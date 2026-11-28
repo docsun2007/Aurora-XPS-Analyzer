@@ -1,0 +1,1057 @@
+{
+  "generated_at": "2026-11-27T15:35:15.278396+00:00",
+  "application_identity": {
+    "display": "1.0.0 Beta 1",
+    "tag": "v1.0.0-beta.1",
+    "windows_version": "1.0.0.1",
+    "version": "1.0.0b1",
+    "build_id": "aurora-1.0.0-beta.1-bcfd124b3fde-20261127T150741450943Z"
+  },
+  "python": "3.12.14",
+  "components": [
+    {
+      "name": "asteval",
+      "version": "1.0.10",
+      "declared_license_summary": "MIT",
+      "metadata_license_expression": "MIT",
+      "source": "https://pypi.org/project/asteval/1.0.10/",
+      "wheel_tags": [
+        "py3-none-any"
+      ],
+      "installed_record_sha256": "2918123957c3023c8a09e81abb1119d43edc244c73a934fe3193477977eca23c",
+      "notices": [
+        "third-party-licenses/asteval/asteval-1.0.10.dist-info/licenses/LICENSE"
+      ],
+      "scope": "Build-environment metadata cross-referenced with frozen module and native member inventory",
+      "purpose": "Scientific, plotting, import/export or transitive runtime dependency",
+      "distribution": "Frozen Python bytecode and/or dynamically loaded native component; see file inventory",
+      "frozen_pyz_root_present": true
+    },
+    {
+      "name": "colorama",
+      "version": "0.4.6",
+      "declared_license_summary": "BSD-3-Clause",
+      "metadata_license_expression": null,
+      "source": "https://pypi.org/project/colorama/0.4.6/",
+      "wheel_tags": [
+        "py2-none-any",
+        "py3-none-any"
+      ],
+      "installed_record_sha256": "2de1747809a165c7c54a2fd115a569a061e6eedf56d5c6db3fe0dc8a2985562f",
+      "notices": [
+        "third-party-licenses/colorama/colorama-0.4.6.dist-info/licenses/LICENSE.txt"
+      ],
+      "scope": "Build-environment component only; not found in the final runtime PYZ or file inventory",
+      "purpose": "Scientific, plotting, import/export or transitive runtime dependency",
+      "distribution": "Not shipped in the frozen payload",
+      "frozen_pyz_root_present": false
+    },
+    {
+      "name": "contourpy",
+      "version": "1.4.0",
+      "declared_license_summary": "BSD-3-Clause",
+      "metadata_license_expression": "BSD-3-Clause",
+      "source": "https://pypi.org/project/contourpy/1.4.0/",
+      "wheel_tags": [
+        "cp312-cp312-win_amd64"
+      ],
+      "installed_record_sha256": "790a9b7d77bc1f7ba7e8a46c0c53bdf4a1322cd9453f013d929a07800fb5fc58",
+      "notices": [
+        "third-party-licenses/contourpy/contourpy-1.4.0.dist-info/licenses/LICENSE"
+      ],
+      "scope": "Build-environment metadata cross-referenced with frozen module and native member inventory",
+      "purpose": "Scientific, plotting, import/export or transitive runtime dependency",
+      "distribution": "Frozen Python bytecode and/or dynamically loaded native component; see file inventory",
+      "frozen_pyz_root_present": true
+    },
+    {
+      "name": "cycler",
+      "version": "0.12.1",
+      "declared_license_summary": "BSD-3-Clause",
+      "metadata_license_expression": null,
+      "source": "https://pypi.org/project/cycler/0.12.1/",
+      "wheel_tags": [
+        "py3-none-any"
+      ],
+      "installed_record_sha256": "f8dc9a6733a66042c10bf714ecf9591bfddd1c772ca09088dfdca9acf871ac99",
+      "notices": [
+        "third-party-licenses/cycler/cycler-0.12.1.dist-info/LICENSE"
+      ],
+      "scope": "Build-environment metadata cross-referenced with frozen module and native member inventory",
+      "purpose": "Scientific, plotting, import/export or transitive runtime dependency",
+      "distribution": "Frozen Python bytecode and/or dynamically loaded native component; see file inventory",
+      "frozen_pyz_root_present": true
+    },
+    {
+      "name": "dill",
+      "version": "0.4.1",
+      "declared_license_summary": "BSD-3-Clause",
+      "metadata_license_expression": null,
+      "source": "https://pypi.org/project/dill/0.4.1/",
+      "wheel_tags": [
+        "py3-none-any"
+      ],
+      "installed_record_sha256": "a778662b720373b60b3f79d644d8ca6aa6450480c9fd095229360341a6a7cd34",
+      "notices": [
+        "third-party-licenses/dill/dill-0.4.1.dist-info/LICENSE"
+      ],
+      "scope": "Build-environment metadata cross-referenced with frozen module and native member inventory",
+      "purpose": "Scientific, plotting, import/export or transitive runtime dependency",
+      "distribution": "Frozen Python bytecode and/or dynamically loaded native component; see file inventory",
+      "frozen_pyz_root_present": true
+    },
+    {
+      "name": "fonttools",
+      "version": "4.66.1",
+      "declared_license_summary": "MIT",
+      "metadata_license_expression": null,
+      "source": "https://pypi.org/project/fonttools/4.66.1/",
+      "wheel_tags": [
+        "cp312-cp312-win_amd64"
+      ],
+      "installed_record_sha256": "22daf3c54f4dfa0fb21fab06515a5a5a835157f3e7a8e63169c2f81b4d2df4cf",
+      "notices": [
+        "third-party-licenses/fonttools/fonttools-4.66.1.dist-info/licenses/LICENSE",
+        "third-party-licenses/fonttools/fonttools-4.66.1.dist-info/licenses/LICENSE.external"
+      ],
+      "scope": "Build-environment metadata cross-referenced with frozen module and native member inventory",
+      "purpose": "Scientific, plotting, import/export or transitive runtime dependency",
+      "distribution": "Frozen Python bytecode and/or dynamically loaded native component; see file inventory",
+      "frozen_pyz_root_present": true
+    },
+    {
+      "name": "kiwisolver",
+      "version": "1.5.1",
+      "declared_license_summary": "BSD-3-Clause",
+      "metadata_license_expression": null,
+      "source": "https://pypi.org/project/kiwisolver/1.5.1/",
+      "wheel_tags": [
+        "cp312-cp312-win_amd64"
+      ],
+      "installed_record_sha256": "fbe0b2c0c50ccb012927c81121c01e6c0dbca864aa8bc6ac5b52b7443fd94d57",
+      "notices": [
+        "third-party-licenses/kiwisolver/kiwisolver-1.5.1.dist-info/licenses/LICENSE"
+      ],
+      "scope": "Build-environment metadata cross-referenced with frozen module and native member inventory",
+      "purpose": "Scientific, plotting, import/export or transitive runtime dependency",
+      "distribution": "Frozen Python bytecode and/or dynamically loaded native component; see file inventory",
+      "frozen_pyz_root_present": true
+    },
+    {
+      "name": "lmfit",
+      "version": "1.3.4",
+      "declared_license_summary": "BSD-3-Clause",
+      "metadata_license_expression": "BSD-3-Clause",
+      "source": "https://pypi.org/project/lmfit/1.3.4/",
+      "wheel_tags": [
+        "py3-none-any"
+      ],
+      "installed_record_sha256": "1924471ef2c3c86d912f3c6201eb2c6e9022244c7259c9ac2f3c38735c6a50a3",
+      "notices": [
+        "third-party-licenses/lmfit/lmfit-1.3.4.dist-info/licenses/LICENSE"
+      ],
+      "scope": "Build-environment metadata cross-referenced with frozen module and native member inventory",
+      "purpose": "Scientific, plotting, import/export or transitive runtime dependency",
+      "distribution": "Frozen Python bytecode and/or dynamically loaded native component; see file inventory",
+      "frozen_pyz_root_present": true
+    },
+    {
+      "name": "matplotlib",
+      "version": "3.11.2",
+      "declared_license_summary": "Matplotlib license",
+      "metadata_license_expression": null,
+      "source": "https://pypi.org/project/matplotlib/3.11.2/",
+      "wheel_tags": [
+        "cp312-cp312-win_amd64"
+      ],
+      "installed_record_sha256": "e8474d77c71b7754a21509ed2730611df7dbb5daf79079ab02cfcfa828516e57",
+      "notices": [
+        "third-party-licenses/matplotlib/matplotlib-3.11.2.dist-info/LICENSE",
+        "third-party-licenses/matplotlib/matplotlib/mpl-data/fonts/ttf/LICENSE_DEJAVU",
+        "third-party-licenses/matplotlib/matplotlib/mpl-data/fonts/ttf/LICENSE_STIX"
+      ],
+      "scope": "Build-environment metadata cross-referenced with frozen module and native member inventory",
+      "purpose": "Scientific, plotting, import/export or transitive runtime dependency",
+      "distribution": "Frozen Python bytecode and/or dynamically loaded native component; see file inventory",
+      "frozen_pyz_root_present": true
+    },
+    {
+      "name": "numpy",
+      "version": "2.3.5",
+      "declared_license_summary": "BSD-3-Clause and bundled native notices",
+      "metadata_license_expression": null,
+      "source": "https://pypi.org/project/numpy/2.3.5/",
+      "wheel_tags": [
+        "cp312-cp312-win_amd64"
+      ],
+      "installed_record_sha256": "9d7876ab13d2f8c32e2282043d8741b8998d2ae77f83de5e690da80330390141",
+      "notices": [
+        "third-party-licenses/numpy/numpy-2.3.5.dist-info/LICENSE.txt",
+        "third-party-licenses/numpy/numpy/_core/include/numpy/random/LICENSE.txt",
+        "third-party-licenses/numpy/numpy/ma/LICENSE",
+        "third-party-licenses/numpy/numpy/random/LICENSE.md"
+      ],
+      "scope": "Build-environment metadata cross-referenced with frozen module and native member inventory",
+      "purpose": "Scientific, plotting, import/export or transitive runtime dependency",
+      "distribution": "Frozen Python bytecode and/or dynamically loaded native component; see file inventory",
+      "frozen_pyz_root_present": true
+    },
+    {
+      "name": "olefile",
+      "version": "0.47",
+      "declared_license_summary": "BSD-2-Clause",
+      "metadata_license_expression": null,
+      "source": "https://pypi.org/project/olefile/0.47/",
+      "wheel_tags": [
+        "py2-none-any",
+        "py3-none-any"
+      ],
+      "installed_record_sha256": "93fbf6ab4c87ddea312c1300e7ef8afba020452c9db45f70682162a3eaa24db4",
+      "notices": [
+        "third-party-licenses/olefile/olefile-0.47.dist-info/LICENSE.txt",
+        "third-party-licenses/olefile/olefile/LICENSE.txt",
+        "third-party-licenses/olefile/olefile/doc/License.html",
+        "third-party-licenses/olefile/olefile/doc/License.md"
+      ],
+      "scope": "Build-environment metadata cross-referenced with frozen module and native member inventory",
+      "purpose": "Scientific, plotting, import/export or transitive runtime dependency",
+      "distribution": "Frozen Python bytecode and/or dynamically loaded native component; see file inventory",
+      "frozen_pyz_root_present": true
+    },
+    {
+      "name": "OriginExt",
+      "version": "1.2.5",
+      "declared_license_summary": "BSD (vendor wheel license)",
+      "metadata_license_expression": null,
+      "source": "https://pypi.org/project/OriginExt/1.2.5/",
+      "wheel_tags": [
+        "cp312-none-win_amd64"
+      ],
+      "installed_record_sha256": "110b7cc1409f3db95accdd821c1102d2ec5c8e1dc9da9579a5052c26351a2b53",
+      "notices": [
+        "third-party-licenses/OriginExt/OriginExt-1.2.5.dist-info/LICENSE.txt",
+        "third-party-licenses/OriginExt/_/_/LICENSE.txt"
+      ],
+      "scope": "Build-environment metadata cross-referenced with frozen module and native member inventory",
+      "purpose": "Scientific, plotting, import/export or transitive runtime dependency",
+      "distribution": "Loose upstream Python modules, native extension and wheel metadata; frozen worker integration verified",
+      "frozen_pyz_root_present": false
+    },
+    {
+      "name": "originpro",
+      "version": "1.1.15",
+      "declared_license_summary": "BSD (vendor wheel license)",
+      "metadata_license_expression": null,
+      "source": "https://pypi.org/project/originpro/1.1.15/",
+      "wheel_tags": [
+        "py3-none-any"
+      ],
+      "installed_record_sha256": "392f459439a8721b6cefe21cf6fc9cd4e3d29d9c401e757bb7c2b66d469275c8",
+      "notices": [
+        "third-party-licenses/originpro/_/_/LICENSE.txt",
+        "third-party-licenses/originpro/originpro-1.1.15.dist-info/LICENSE.txt"
+      ],
+      "scope": "Build-environment metadata cross-referenced with frozen module and native member inventory",
+      "purpose": "Scientific, plotting, import/export or transitive runtime dependency",
+      "distribution": "Loose upstream Python modules, native extension and wheel metadata; frozen worker integration verified",
+      "frozen_pyz_root_present": false
+    },
+    {
+      "name": "PySide6_Essentials",
+      "version": "6.10.3",
+      "declared_license_summary": "LGPL-3.0-only selected",
+      "metadata_license_expression": null,
+      "source": "https://pypi.org/project/PySide6_Essentials/6.10.3/",
+      "wheel_tags": [
+        "cp39-abi3-win_amd64"
+      ],
+      "installed_record_sha256": "28614fee09b8bd71f821c10dbd59445020682bc613ebb87816de8e205cf4205f",
+      "notices": [
+        "third-party-licenses/PySide6_Essentials/pyside6_essentials-6.10.3.dist-info/licenses/LicenseRef-Qt-Commercial.txt"
+      ],
+      "scope": "Build-environment metadata cross-referenced with frozen module and native member inventory",
+      "purpose": "Qt user interface and binding",
+      "distribution": "Frozen Python bytecode and/or dynamically loaded native component; see file inventory",
+      "frozen_pyz_root_present": true
+    },
+    {
+      "name": "scipy",
+      "version": "1.18.1",
+      "declared_license_summary": "BSD-3-Clause and bundled native notices",
+      "metadata_license_expression": null,
+      "source": "https://pypi.org/project/scipy/1.18.1/",
+      "wheel_tags": [
+        "cp312-cp312-win_amd64"
+      ],
+      "installed_record_sha256": "f6714c5e83015220181b06792538f239db16a85ca4c0d8ca5c7ccef0daf03e69",
+      "notices": [
+        "third-party-licenses/scipy/scipy-1.18.1.dist-info/LICENSE.txt",
+        "third-party-licenses/scipy/scipy/_lib/_uarray/LICENSE",
+        "third-party-licenses/scipy/scipy/fft/_duccfft/LICENSE.md",
+        "third-party-licenses/scipy/scipy/integrate/LICENSE_DOP",
+        "third-party-licenses/scipy/scipy/spatial/qhull_src/COPYING_QHULL.txt"
+      ],
+      "scope": "Build-environment metadata cross-referenced with frozen module and native member inventory",
+      "purpose": "Scientific, plotting, import/export or transitive runtime dependency",
+      "distribution": "Frozen Python bytecode and/or dynamically loaded native component; see file inventory",
+      "frozen_pyz_root_present": true
+    },
+    {
+      "name": "shiboken6",
+      "version": "6.10.3",
+      "declared_license_summary": "LGPL-3.0-only selected",
+      "metadata_license_expression": null,
+      "source": "https://pypi.org/project/shiboken6/6.10.3/",
+      "wheel_tags": [
+        "cp39-abi3-win_amd64"
+      ],
+      "installed_record_sha256": "056b87349c96c87d49d458607cc1206fba04769079e3d7a0ab612f26f7d435b7",
+      "notices": [
+        "third-party-licenses/shiboken6/shiboken6-6.10.3.dist-info/licenses/LicenseRef-Qt-Commercial.txt"
+      ],
+      "scope": "Build-environment metadata cross-referenced with frozen module and native member inventory",
+      "purpose": "Qt user interface and binding",
+      "distribution": "Frozen Python bytecode and/or dynamically loaded native component; see file inventory",
+      "frozen_pyz_root_present": true
+    },
+    {
+      "name": "uncertainties",
+      "version": "3.2.3",
+      "declared_license_summary": "BSD-3-Clause",
+      "metadata_license_expression": null,
+      "source": "https://pypi.org/project/uncertainties/3.2.3/",
+      "wheel_tags": [
+        "py3-none-any"
+      ],
+      "installed_record_sha256": "a9e401a0fc2e4294f3650d74493e4163493aee8741355452d15a898eb5f4fd50",
+      "notices": [
+        "third-party-licenses/uncertainties/uncertainties-3.2.3.dist-info/licenses/LICENSE.txt"
+      ],
+      "scope": "Build-environment metadata cross-referenced with frozen module and native member inventory",
+      "purpose": "Scientific, plotting, import/export or transitive runtime dependency",
+      "distribution": "Frozen Python bytecode and/or dynamically loaded native component; see file inventory",
+      "frozen_pyz_root_present": true
+    },
+    {
+      "name": "xlrd",
+      "version": "2.0.2",
+      "declared_license_summary": "BSD (wheel license)",
+      "metadata_license_expression": null,
+      "source": "https://pypi.org/project/xlrd/2.0.2/",
+      "wheel_tags": [
+        "py2-none-any",
+        "py3-none-any"
+      ],
+      "installed_record_sha256": "9f12c2bd62b4dfdada806b7beae589b5e2f94fb1ffe472628acf005851f69b33",
+      "notices": [
+        "third-party-licenses/xlrd/xlrd-2.0.2.dist-info/LICENSE"
+      ],
+      "scope": "Build-environment metadata cross-referenced with frozen module and native member inventory",
+      "purpose": "Scientific, plotting, import/export or transitive runtime dependency",
+      "distribution": "Frozen Python bytecode and/or dynamically loaded native component; see file inventory",
+      "frozen_pyz_root_present": true
+    },
+    {
+      "name": "xlsxwriter",
+      "version": "3.2.9",
+      "declared_license_summary": "BSD-2-Clause",
+      "metadata_license_expression": null,
+      "source": "https://pypi.org/project/xlsxwriter/3.2.9/",
+      "wheel_tags": [
+        "py3-none-any"
+      ],
+      "installed_record_sha256": "c5a92d6226efb6b5e63d8059d9aa743513ad876b36e1138961b6db53499ad1c6",
+      "notices": [
+        "third-party-licenses/xlsxwriter/xlsxwriter-3.2.9.dist-info/LICENSE.txt"
+      ],
+      "scope": "Build-environment metadata cross-referenced with frozen module and native member inventory",
+      "purpose": "Scientific, plotting, import/export or transitive runtime dependency",
+      "distribution": "Frozen Python bytecode and/or dynamically loaded native component; see file inventory",
+      "frozen_pyz_root_present": true
+    },
+    {
+      "name": "openpyxl",
+      "version": "3.1.5",
+      "declared_license_summary": "MIT",
+      "metadata_license_expression": null,
+      "source": "https://pypi.org/project/openpyxl/3.1.5/",
+      "wheel_tags": [
+        "py2-none-any",
+        "py3-none-any"
+      ],
+      "installed_record_sha256": "2d72151aa1e8dfbfecb5bdcaed27ec7a1c539a1415409a08c4253f7f54a93066",
+      "notices": [],
+      "scope": "Build-environment metadata cross-referenced with frozen module and native member inventory",
+      "purpose": "Scientific, plotting, import/export or transitive runtime dependency",
+      "distribution": "Frozen Python bytecode and/or dynamically loaded native component; see file inventory",
+      "frozen_pyz_root_present": true
+    },
+    {
+      "name": "pandas",
+      "version": "3.0.1",
+      "declared_license_summary": "BSD-3-Clause",
+      "metadata_license_expression": null,
+      "source": "https://pypi.org/project/pandas/3.0.1/",
+      "wheel_tags": [
+        "cp312-cp312-win_amd64"
+      ],
+      "installed_record_sha256": "390cbfa69f8f371ba3017600b20e3c55772499cff02d783d249db195d7e9f314",
+      "notices": [
+        "third-party-licenses/pandas/pandas-3.0.1.dist-info/LICENSE"
+      ],
+      "scope": "Build-environment metadata cross-referenced with frozen module and native member inventory",
+      "purpose": "Scientific, plotting, import/export or transitive runtime dependency",
+      "distribution": "Frozen Python bytecode and/or dynamically loaded native component; see file inventory",
+      "frozen_pyz_root_present": true
+    },
+    {
+      "name": "pillow",
+      "version": "13.0.0",
+      "declared_license_summary": "MIT-CMU and bundled notices",
+      "metadata_license_expression": "MIT-CMU",
+      "source": "https://pypi.org/project/pillow/13.0.0/",
+      "wheel_tags": [
+        "cp312-cp312-win_amd64"
+      ],
+      "installed_record_sha256": "b9a637bc7c76d3a6f0b1c7442dfe95a365bf321ea20de9d293eba81e75d55844",
+      "notices": [
+        "third-party-licenses/pillow/pillow-13.0.0.dist-info/licenses/LICENSE"
+      ],
+      "scope": "Build-environment metadata cross-referenced with frozen module and native member inventory",
+      "purpose": "Scientific, plotting, import/export or transitive runtime dependency",
+      "distribution": "Frozen Python bytecode and/or dynamically loaded native component; see file inventory",
+      "frozen_pyz_root_present": true
+    },
+    {
+      "name": "python-dateutil",
+      "version": "4.0.0",
+      "declared_license_summary": "Apache-2.0 OR BSD-3-Clause",
+      "metadata_license_expression": "BSD-3-Clause",
+      "source": "https://pypi.org/project/python-dateutil/4.0.0/",
+      "wheel_tags": [
+        "py3-none-any"
+      ],
+      "installed_record_sha256": "76aa2bb6e45b2db170cb98c859ee8374a68fa16305e0c194117841a294594f44",
+      "notices": [
+        "third-party-licenses/python-dateutil/python_dateutil-4.0.0.dist-info/licenses/LICENSE"
+      ],
+      "scope": "Build-environment metadata cross-referenced with frozen module and native member inventory",
+      "purpose": "Scientific, plotting, import/export or transitive runtime dependency",
+      "distribution": "Frozen Python bytecode and/or dynamically loaded native component; see file inventory",
+      "frozen_pyz_root_present": true
+    },
+    {
+      "name": "pyparsing",
+      "version": "3.3.3",
+      "declared_license_summary": "MIT",
+      "metadata_license_expression": "MIT",
+      "source": "https://pypi.org/project/pyparsing/3.3.3/",
+      "wheel_tags": [
+        "py3-none-any"
+      ],
+      "installed_record_sha256": "d8b29a09cebab09e73f6fd6e3221f219f8cc6ab6458b03e934c7170ed6b58f10",
+      "notices": [
+        "third-party-licenses/pyparsing/pyparsing-3.3.3.dist-info/licenses/LICENSE"
+      ],
+      "scope": "Build-environment metadata cross-referenced with frozen module and native member inventory",
+      "purpose": "Scientific, plotting, import/export or transitive runtime dependency",
+      "distribution": "Frozen Python bytecode and/or dynamically loaded native component; see file inventory",
+      "frozen_pyz_root_present": true
+    },
+    {
+      "name": "tzdata",
+      "version": "2026.6",
+      "declared_license_summary": "Apache-2.0 (wheel license)",
+      "metadata_license_expression": null,
+      "source": "https://pypi.org/project/tzdata/2026.6/",
+      "wheel_tags": [
+        "py2-none-any",
+        "py3-none-any"
+      ],
+      "installed_record_sha256": "c295cf3a44c9b80328eeeba5251ccdbc1df6bdac4461414d3267240f63d27fcf",
+      "notices": [
+        "third-party-licenses/tzdata/tzdata-2026.6.dist-info/licenses/LICENSE",
+        "third-party-licenses/tzdata/tzdata-2026.6.dist-info/licenses/licenses/LICENSE_APACHE"
+      ],
+      "scope": "Build-environment metadata cross-referenced with frozen module and native member inventory",
+      "purpose": "Scientific, plotting, import/export or transitive runtime dependency",
+      "distribution": "Frozen Python bytecode and/or dynamically loaded native component; see file inventory",
+      "frozen_pyz_root_present": true
+    },
+    {
+      "name": "et_xmlfile",
+      "version": "2.0.0",
+      "declared_license_summary": "MIT",
+      "metadata_license_expression": null,
+      "source": "https://pypi.org/project/et_xmlfile/2.0.0/",
+      "wheel_tags": [
+        "py3-none-any"
+      ],
+      "installed_record_sha256": "abe0b1c5ca28b3115decbb9a753bc9e3a3daebdc568592e9a62395e46fef096f",
+      "notices": [],
+      "scope": "Build-environment metadata cross-referenced with frozen module and native member inventory",
+      "purpose": "Scientific, plotting, import/export or transitive runtime dependency",
+      "distribution": "Frozen Python bytecode and/or dynamically loaded native component; see file inventory",
+      "frozen_pyz_root_present": true
+    },
+    {
+      "name": "certifi",
+      "version": "2026.10.19",
+      "declared_license_summary": "MPL-2.0",
+      "metadata_license_expression": null,
+      "source": "https://pypi.org/project/certifi/2026.10.19/",
+      "wheel_tags": [
+        "py3-none-any"
+      ],
+      "installed_record_sha256": "7fd186dcd29848d0ebd5e715e4ab615fc99f99b6400afde97c67808a5ad4e93f",
+      "notices": [
+        "third-party-licenses/certifi/certifi-2026.10.19.dist-info/licenses/LICENSE"
+      ],
+      "scope": "Build-environment metadata cross-referenced with frozen module and native member inventory",
+      "purpose": "Scientific, plotting, import/export or transitive runtime dependency",
+      "distribution": "Frozen Python bytecode and/or dynamically loaded native component; see file inventory",
+      "frozen_pyz_root_present": true
+    },
+    {
+      "name": "charset-normalizer",
+      "version": "3.5.2",
+      "declared_license_summary": "MIT",
+      "metadata_license_expression": null,
+      "source": "https://pypi.org/project/charset-normalizer/3.5.2/",
+      "wheel_tags": [
+        "cp312-cp312-win_amd64"
+      ],
+      "installed_record_sha256": "1eb34d742c424bac20c78f1d69b6955afa3e327b58df1e4bdc9a4b90983570bd",
+      "notices": [
+        "third-party-licenses/charset-normalizer/charset_normalizer-3.5.2.dist-info/licenses/LICENSE"
+      ],
+      "scope": "Build-environment metadata cross-referenced with frozen module and native member inventory",
+      "purpose": "Scientific, plotting, import/export or transitive runtime dependency",
+      "distribution": "Frozen Python bytecode and/or dynamically loaded native component; see file inventory",
+      "frozen_pyz_root_present": true
+    },
+    {
+      "name": "lxml",
+      "version": "6.1.1",
+      "declared_license_summary": "BSD and bundled notices",
+      "metadata_license_expression": null,
+      "source": "https://pypi.org/project/lxml/6.1.1/",
+      "wheel_tags": [
+        "cp312-cp312-win_amd64"
+      ],
+      "installed_record_sha256": "317e547131a083722b88344a1c19843cb3b49866ff03cc3b4235116f96ec3ade",
+      "notices": [
+        "third-party-licenses/lxml/lxml-6.1.1.dist-info/licenses/LICENSE.txt",
+        "third-party-licenses/lxml/lxml-6.1.1.dist-info/licenses/LICENSES.txt"
+      ],
+      "scope": "Build-environment metadata cross-referenced with frozen module and native member inventory",
+      "purpose": "Scientific, plotting, import/export or transitive runtime dependency",
+      "distribution": "Frozen Python bytecode and/or dynamically loaded native component; see file inventory",
+      "frozen_pyz_root_present": true
+    },
+    {
+      "name": "packaging",
+      "version": "26.4",
+      "declared_license_summary": "Apache-2.0 OR BSD-2-Clause",
+      "metadata_license_expression": "Apache-2.0 OR BSD-2-Clause",
+      "source": "https://pypi.org/project/packaging/26.4/",
+      "wheel_tags": [
+        "py3-none-any"
+      ],
+      "installed_record_sha256": "838b520963f2bc62c658a0ef710de4942c9b5d53a19da8ddb72a766d1936c4b5",
+      "notices": [
+        "third-party-licenses/packaging/packaging-26.4.dist-info/licenses/LICENSE",
+        "third-party-licenses/packaging/packaging-26.4.dist-info/licenses/LICENSE.APACHE",
+        "third-party-licenses/packaging/packaging-26.4.dist-info/licenses/LICENSE.BSD"
+      ],
+      "scope": "Build-environment metadata cross-referenced with frozen module and native member inventory",
+      "purpose": "Scientific, plotting, import/export or transitive runtime dependency",
+      "distribution": "Frozen Python bytecode and/or dynamically loaded native component; see file inventory",
+      "frozen_pyz_root_present": true
+    },
+    {
+      "name": "setuptools",
+      "version": "84.2.1",
+      "declared_license_summary": "MIT",
+      "metadata_license_expression": "MIT",
+      "source": "https://pypi.org/project/setuptools/84.2.1/",
+      "wheel_tags": [
+        "py3-none-any"
+      ],
+      "installed_record_sha256": "0b482e779bec1ee3553dd35a6f4b1a5a51dec758fb1be242867e1db991035577",
+      "notices": [
+        "third-party-licenses/setuptools/setuptools-84.2.1.dist-info/licenses/LICENSE",
+        "third-party-licenses/setuptools/setuptools/_vendor/autocommand-2.2.2.dist-info/LICENSE",
+        "third-party-licenses/setuptools/setuptools/_vendor/backports.tarfile-1.2.0.dist-info/LICENSE",
+        "third-party-licenses/setuptools/setuptools/_vendor/importlib_metadata-8.7.1.dist-info/licenses/LICENSE",
+        "third-party-licenses/setuptools/setuptools/_vendor/jaraco.text-4.0.0.dist-info/LICENSE",
+        "third-party-licenses/setuptools/setuptools/_vendor/jaraco_context-6.1.0.dist-info/licenses/LICENSE",
+        "third-party-licenses/setuptools/setuptools/_vendor/jaraco_functools-4.4.0.dist-info/licenses/LICENSE",
+        "third-party-licenses/setuptools/setuptools/_vendor/more_itertools-10.8.0.dist-info/licenses/LICENSE",
+        "third-party-licenses/setuptools/setuptools/_vendor/packaging-26.3.dist-info/licenses/LICENSE",
+        "third-party-licenses/setuptools/setuptools/_vendor/packaging-26.3.dist-info/licenses/LICENSE.APACHE",
+        "third-party-licenses/setuptools/setuptools/_vendor/packaging-26.3.dist-info/licenses/LICENSE.BSD",
+        "third-party-licenses/setuptools/setuptools/_vendor/platformdirs-4.4.0.dist-info/licenses/LICENSE",
+        "third-party-licenses/setuptools/setuptools/_vendor/tomli-2.4.0.dist-info/licenses/LICENSE",
+        "third-party-licenses/setuptools/setuptools/_vendor/wheel-0.46.3.dist-info/licenses/LICENSE.txt",
+        "third-party-licenses/setuptools/setuptools/_vendor/zipp-3.23.0.dist-info/licenses/LICENSE",
+        "third-party-licenses/setuptools/setuptools/config/NOTICE",
+        "third-party-licenses/setuptools/setuptools/config/_validate_pyproject/NOTICE"
+      ],
+      "scope": "Build-environment metadata cross-referenced with frozen module and native member inventory",
+      "purpose": "Scientific, plotting, import/export or transitive runtime dependency",
+      "distribution": "Frozen Python bytecode and/or dynamically loaded native component; see file inventory",
+      "frozen_pyz_root_present": true
+    },
+    {
+      "name": "cffi",
+      "version": "2.1.1",
+      "declared_license_summary": "MIT",
+      "metadata_license_expression": "MIT-0",
+      "source": "https://pypi.org/project/cffi/2.1.1/",
+      "wheel_tags": [
+        "cp312-cp312-win_amd64"
+      ],
+      "installed_record_sha256": "54ab8918021faa96fbc44e5fb969dd03ad15c4ef031d1a0ada08fa9cd422af19",
+      "notices": [
+        "third-party-licenses/cffi/cffi-2.1.1.dist-info/licenses/LICENSE"
+      ],
+      "scope": "Build-environment metadata cross-referenced with frozen module and native member inventory",
+      "purpose": "Scientific, plotting, import/export or transitive runtime dependency",
+      "distribution": "Frozen Python bytecode and/or dynamically loaded native component; see file inventory",
+      "frozen_pyz_root_present": true
+    },
+    {
+      "name": "pycparser",
+      "version": "3.12",
+      "declared_license_summary": "BSD-3-Clause",
+      "metadata_license_expression": "BSD-3-Clause",
+      "source": "https://pypi.org/project/pycparser/3.12/",
+      "wheel_tags": [
+        "py3-none-any"
+      ],
+      "installed_record_sha256": "aa4140358193698685bab079a76cdb95f9eccc370b0be2278f783657dd6d23ea",
+      "notices": [
+        "third-party-licenses/pycparser/pycparser-3.12.dist-info/licenses/LICENSE"
+      ],
+      "scope": "Build-environment metadata cross-referenced with frozen module and native member inventory",
+      "purpose": "Scientific, plotting, import/export or transitive runtime dependency",
+      "distribution": "Frozen Python bytecode and/or dynamically loaded native component; see file inventory",
+      "frozen_pyz_root_present": true
+    },
+    {
+      "name": "typing_extensions",
+      "version": "4.16.0",
+      "declared_license_summary": "PSF-2.0",
+      "metadata_license_expression": "PSF-2.0",
+      "source": "https://pypi.org/project/typing_extensions/4.16.0/",
+      "wheel_tags": [
+        "py3-none-any"
+      ],
+      "installed_record_sha256": "a346a921aa5be35b34ced3258614183d152887b954caaae5de2a94be72d5f2ec",
+      "notices": [
+        "third-party-licenses/typing_extensions/typing_extensions-4.16.0.dist-info/licenses/LICENSE"
+      ],
+      "scope": "Build-environment metadata cross-referenced with frozen module and native member inventory",
+      "purpose": "Scientific, plotting, import/export or transitive runtime dependency",
+      "distribution": "Frozen Python bytecode and/or dynamically loaded native component; see file inventory",
+      "frozen_pyz_root_present": true
+    },
+    {
+      "name": "wheel",
+      "version": "0.48.0",
+      "declared_license_summary": "MIT",
+      "metadata_license_expression": "MIT",
+      "source": "https://pypi.org/project/wheel/0.48.0/",
+      "wheel_tags": [
+        "py3-none-any"
+      ],
+      "installed_record_sha256": "2b84b27d67f92ccf6dcf4bf878ec845d6400bb9bfd8f99aaa78f83baba7d24a2",
+      "notices": [
+        "third-party-licenses/wheel/wheel-0.48.0.dist-info/licenses/LICENSE.txt"
+      ],
+      "scope": "Build-environment metadata cross-referenced with frozen module and native member inventory",
+      "purpose": "Scientific, plotting, import/export or transitive runtime dependency",
+      "distribution": "Frozen Python bytecode and/or dynamically loaded native component; see file inventory",
+      "frozen_pyz_root_present": true
+    },
+    {
+      "name": "PyInstaller",
+      "version": "6.22.3",
+      "declared_license_summary": "GPL-2.0-or-later with bootloader exception",
+      "metadata_license_expression": null,
+      "source": "https://pypi.org/project/PyInstaller/6.22.3/",
+      "wheel_tags": [
+        "py3-none-win_amd64"
+      ],
+      "installed_record_sha256": "32169398338ec6d08ec89c9984125d9985b9cbd599851506fbe5f9951cfe71eb",
+      "notices": [
+        "third-party-licenses/PyInstaller/pyinstaller-6.22.3.dist-info/licenses/COPYING.txt"
+      ],
+      "scope": "Build-environment metadata cross-referenced with frozen module and native member inventory",
+      "purpose": "Frozen bootloader and bundled supporting loader modules",
+      "distribution": "Bootloader and selected support modules, under upstream application-bundling exception",
+      "frozen_pyz_root_present": false
+    }
+  ],
+  "runtime_native_paths": [
+    "_internal/_asyncio.pyd",
+    "_internal/_bz2.pyd",
+    "_internal/_cffi_backend.cp312-win_amd64.pyd",
+    "_internal/_ctypes.pyd",
+    "_internal/_decimal.pyd",
+    "_internal/_elementtree.pyd",
+    "_internal/_hashlib.pyd",
+    "_internal/_lzma.pyd",
+    "_internal/_multiprocessing.pyd",
+    "_internal/_overlapped.pyd",
+    "_internal/_queue.pyd",
+    "_internal/_socket.pyd",
+    "_internal/_sqlite3.pyd",
+    "_internal/_ssl.pyd",
+    "_internal/_uuid.pyd",
+    "_internal/_wmi.pyd",
+    "_internal/_zoneinfo.pyd",
+    "_internal/api-ms-win-core-console-l1-1-0.dll",
+    "_internal/api-ms-win-core-datetime-l1-1-0.dll",
+    "_internal/api-ms-win-core-debug-l1-1-0.dll",
+    "_internal/api-ms-win-core-errorhandling-l1-1-0.dll",
+    "_internal/api-ms-win-core-fibers-l1-1-0.dll",
+    "_internal/api-ms-win-core-fibers-l1-1-1.dll",
+    "_internal/api-ms-win-core-file-l1-1-0.dll",
+    "_internal/api-ms-win-core-file-l1-2-0.dll",
+    "_internal/api-ms-win-core-file-l2-1-0.dll",
+    "_internal/api-ms-win-core-handle-l1-1-0.dll",
+    "_internal/api-ms-win-core-heap-l1-1-0.dll",
+    "_internal/api-ms-win-core-interlocked-l1-1-0.dll",
+    "_internal/api-ms-win-core-kernel32-legacy-l1-1-1.dll",
+    "_internal/api-ms-win-core-libraryloader-l1-1-0.dll",
+    "_internal/api-ms-win-core-localization-l1-2-0.dll",
+    "_internal/api-ms-win-core-memory-l1-1-0.dll",
+    "_internal/api-ms-win-core-namedpipe-l1-1-0.dll",
+    "_internal/api-ms-win-core-processenvironment-l1-1-0.dll",
+    "_internal/api-ms-win-core-processthreads-l1-1-0.dll",
+    "_internal/api-ms-win-core-processthreads-l1-1-1.dll",
+    "_internal/api-ms-win-core-profile-l1-1-0.dll",
+    "_internal/api-ms-win-core-rtlsupport-l1-1-0.dll",
+    "_internal/api-ms-win-core-string-l1-1-0.dll",
+    "_internal/api-ms-win-core-synch-l1-1-0.dll",
+    "_internal/api-ms-win-core-synch-l1-2-0.dll",
+    "_internal/api-ms-win-core-sysinfo-l1-1-0.dll",
+    "_internal/api-ms-win-core-sysinfo-l1-2-0.dll",
+    "_internal/api-ms-win-core-timezone-l1-1-0.dll",
+    "_internal/api-ms-win-core-util-l1-1-0.dll",
+    "_internal/api-ms-win-crt-conio-l1-1-0.dll",
+    "_internal/api-ms-win-crt-convert-l1-1-0.dll",
+    "_internal/api-ms-win-crt-environment-l1-1-0.dll",
+    "_internal/api-ms-win-crt-filesystem-l1-1-0.dll",
+    "_internal/api-ms-win-crt-heap-l1-1-0.dll",
+    "_internal/api-ms-win-crt-locale-l1-1-0.dll",
+    "_internal/api-ms-win-crt-math-l1-1-0.dll",
+    "_internal/api-ms-win-crt-private-l1-1-0.dll",
+    "_internal/api-ms-win-crt-process-l1-1-0.dll",
+    "_internal/api-ms-win-crt-runtime-l1-1-0.dll",
+    "_internal/api-ms-win-crt-stdio-l1-1-0.dll",
+    "_internal/api-ms-win-crt-string-l1-1-0.dll",
+    "_internal/api-ms-win-crt-time-l1-1-0.dll",
+    "_internal/api-ms-win-crt-utility-l1-1-0.dll",
+    "_internal/charset_normalizer/cd.cp312-win_amd64.pyd",
+    "_internal/charset_normalizer/md.cp312-win_amd64.pyd",
+    "_internal/contourpy/_contourpy.cp312-win_amd64.pyd",
+    "_internal/icudt78.dll",
+    "_internal/kiwisolver/_cext.cp312-win_amd64.pyd",
+    "_internal/libcrypto-3-x64.dll",
+    "_internal/libffi-8.dll",
+    "_internal/libssl-3-x64.dll",
+    "_internal/lxml/_elementpath.cp312-win_amd64.pyd",
+    "_internal/lxml/builder.cp312-win_amd64.pyd",
+    "_internal/lxml/etree.cp312-win_amd64.pyd",
+    "_internal/lxml/html/_difflib.cp312-win_amd64.pyd",
+    "_internal/lxml/html/diff.cp312-win_amd64.pyd",
+    "_internal/lxml/objectify.cp312-win_amd64.pyd",
+    "_internal/lxml/sax.cp312-win_amd64.pyd",
+    "_internal/matplotlib/_c_internal_utils.cp312-win_amd64.pyd",
+    "_internal/matplotlib/_image.cp312-win_amd64.pyd",
+    "_internal/matplotlib/_path.cp312-win_amd64.pyd",
+    "_internal/matplotlib/_qhull.cp312-win_amd64.pyd",
+    "_internal/matplotlib/_tri.cp312-win_amd64.pyd",
+    "_internal/matplotlib/backends/_backend_agg.cp312-win_amd64.pyd",
+    "_internal/matplotlib/ft2font.cp312-win_amd64.pyd",
+    "_internal/numpy/_core/_multiarray_tests.cp312-win_amd64.pyd",
+    "_internal/numpy/_core/_multiarray_umath.cp312-win_amd64.pyd",
+    "_internal/numpy/fft/_pocketfft_umath.cp312-win_amd64.pyd",
+    "_internal/numpy/linalg/_umath_linalg.cp312-win_amd64.pyd",
+    "_internal/numpy/random/_bounded_integers.cp312-win_amd64.pyd",
+    "_internal/numpy/random/_common.cp312-win_amd64.pyd",
+    "_internal/numpy/random/_generator.cp312-win_amd64.pyd",
+    "_internal/numpy/random/_mt19937.cp312-win_amd64.pyd",
+    "_internal/numpy/random/_pcg64.cp312-win_amd64.pyd",
+    "_internal/numpy/random/_philox.cp312-win_amd64.pyd",
+    "_internal/numpy/random/_sfc64.cp312-win_amd64.pyd",
+    "_internal/numpy/random/bit_generator.cp312-win_amd64.pyd",
+    "_internal/numpy/random/mtrand.cp312-win_amd64.pyd",
+    "_internal/numpy.libs/libscipy_openblas64_-9e3e5a4229c1ca39f10dc82bba9e2b2b.dll",
+    "_internal/numpy.libs/msvcp140-a4c2229bdc2a2a630acdc095b4d86008.dll",
+    "_internal/OriginExt/_OriginExt.pyd",
+    "_internal/pandas/_libs/_cyutility.cp312-win_amd64.pyd",
+    "_internal/pandas/_libs/algos.cp312-win_amd64.pyd",
+    "_internal/pandas/_libs/arrays.cp312-win_amd64.pyd",
+    "_internal/pandas/_libs/byteswap.cp312-win_amd64.pyd",
+    "_internal/pandas/_libs/groupby.cp312-win_amd64.pyd",
+    "_internal/pandas/_libs/hashing.cp312-win_amd64.pyd",
+    "_internal/pandas/_libs/hashtable.cp312-win_amd64.pyd",
+    "_internal/pandas/_libs/index.cp312-win_amd64.pyd",
+    "_internal/pandas/_libs/indexing.cp312-win_amd64.pyd",
+    "_internal/pandas/_libs/internals.cp312-win_amd64.pyd",
+    "_internal/pandas/_libs/interval.cp312-win_amd64.pyd",
+    "_internal/pandas/_libs/join.cp312-win_amd64.pyd",
+    "_internal/pandas/_libs/json.cp312-win_amd64.pyd",
+    "_internal/pandas/_libs/lib.cp312-win_amd64.pyd",
+    "_internal/pandas/_libs/missing.cp312-win_amd64.pyd",
+    "_internal/pandas/_libs/ops.cp312-win_amd64.pyd",
+    "_internal/pandas/_libs/ops_dispatch.cp312-win_amd64.pyd",
+    "_internal/pandas/_libs/pandas_datetime.cp312-win_amd64.pyd",
+    "_internal/pandas/_libs/pandas_parser.cp312-win_amd64.pyd",
+    "_internal/pandas/_libs/parsers.cp312-win_amd64.pyd",
+    "_internal/pandas/_libs/properties.cp312-win_amd64.pyd",
+    "_internal/pandas/_libs/reshape.cp312-win_amd64.pyd",
+    "_internal/pandas/_libs/sas.cp312-win_amd64.pyd",
+    "_internal/pandas/_libs/sparse.cp312-win_amd64.pyd",
+    "_internal/pandas/_libs/testing.cp312-win_amd64.pyd",
+    "_internal/pandas/_libs/tslib.cp312-win_amd64.pyd",
+    "_internal/pandas/_libs/tslibs/base.cp312-win_amd64.pyd",
+    "_internal/pandas/_libs/tslibs/ccalendar.cp312-win_amd64.pyd",
+    "_internal/pandas/_libs/tslibs/conversion.cp312-win_amd64.pyd",
+    "_internal/pandas/_libs/tslibs/dtypes.cp312-win_amd64.pyd",
+    "_internal/pandas/_libs/tslibs/fields.cp312-win_amd64.pyd",
+    "_internal/pandas/_libs/tslibs/nattype.cp312-win_amd64.pyd",
+    "_internal/pandas/_libs/tslibs/np_datetime.cp312-win_amd64.pyd",
+    "_internal/pandas/_libs/tslibs/offsets.cp312-win_amd64.pyd",
+    "_internal/pandas/_libs/tslibs/parsing.cp312-win_amd64.pyd",
+    "_internal/pandas/_libs/tslibs/period.cp312-win_amd64.pyd",
+    "_internal/pandas/_libs/tslibs/strptime.cp312-win_amd64.pyd",
+    "_internal/pandas/_libs/tslibs/timedeltas.cp312-win_amd64.pyd",
+    "_internal/pandas/_libs/tslibs/timestamps.cp312-win_amd64.pyd",
+    "_internal/pandas/_libs/tslibs/timezones.cp312-win_amd64.pyd",
+    "_internal/pandas/_libs/tslibs/tzconversion.cp312-win_amd64.pyd",
+    "_internal/pandas/_libs/tslibs/vectorized.cp312-win_amd64.pyd",
+    "_internal/pandas/_libs/window/aggregations.cp312-win_amd64.pyd",
+    "_internal/pandas/_libs/window/indexers.cp312-win_amd64.pyd",
+    "_internal/pandas/_libs/writers.cp312-win_amd64.pyd",
+    "_internal/pandas.libs/msvcp140-a4c2229bdc2a2a630acdc095b4d86008.dll",
+    "_internal/PIL/_avif.cp312-win_amd64.pyd",
+    "_internal/PIL/_imaging.cp312-win_amd64.pyd",
+    "_internal/PIL/_imagingcms.cp312-win_amd64.pyd",
+    "_internal/PIL/_imagingtk.cp312-win_amd64.pyd",
+    "_internal/PIL/_webp.cp312-win_amd64.pyd",
+    "_internal/pyexpat.pyd",
+    "_internal/PySide6/MSVCP140.dll",
+    "_internal/PySide6/MSVCP140_1.dll",
+    "_internal/PySide6/MSVCP140_2.dll",
+    "_internal/PySide6/opengl32sw.dll",
+    "_internal/PySide6/plugins/iconengines/qsvgicon.dll",
+    "_internal/PySide6/plugins/imageformats/qico.dll",
+    "_internal/PySide6/plugins/imageformats/qjpeg.dll",
+    "_internal/PySide6/plugins/imageformats/qsvg.dll",
+    "_internal/PySide6/plugins/platforms/qoffscreen.dll",
+    "_internal/PySide6/plugins/platforms/qwindows.dll",
+    "_internal/PySide6/plugins/styles/qmodernwindowsstyle.dll",
+    "_internal/PySide6/pyside6.abi3.dll",
+    "_internal/PySide6/Qt6Core.dll",
+    "_internal/PySide6/Qt6Gui.dll",
+    "_internal/PySide6/Qt6Network.dll",
+    "_internal/PySide6/Qt6Svg.dll",
+    "_internal/PySide6/Qt6Widgets.dll",
+    "_internal/PySide6/QtCore.pyd",
+    "_internal/PySide6/QtGui.pyd",
+    "_internal/PySide6/QtNetwork.pyd",
+    "_internal/PySide6/QtSvg.pyd",
+    "_internal/PySide6/QtWidgets.pyd",
+    "_internal/PySide6/VCRUNTIME140.dll",
+    "_internal/PySide6/VCRUNTIME140_1.dll",
+    "_internal/python3.dll",
+    "_internal/python312.dll",
+    "_internal/scipy/_cyutility.cp312-win_amd64.pyd",
+    "_internal/scipy/_lib/_ccallback_c.cp312-win_amd64.pyd",
+    "_internal/scipy/_lib/_fpumode.cp312-win_amd64.pyd",
+    "_internal/scipy/_lib/_uarray/_uarray.cp312-win_amd64.pyd",
+    "_internal/scipy/_lib/messagestream.cp312-win_amd64.pyd",
+    "_internal/scipy/fft/_duccfft/pyduccfft.cp312-win_amd64.pyd",
+    "_internal/scipy/integrate/_dop.cp312-win_amd64.pyd",
+    "_internal/scipy/integrate/_odepack.cp312-win_amd64.pyd",
+    "_internal/scipy/integrate/_quadpack.cp312-win_amd64.pyd",
+    "_internal/scipy/integrate/_vode.cp312-win_amd64.pyd",
+    "_internal/scipy/interpolate/_dierckx.cp312-win_amd64.pyd",
+    "_internal/scipy/interpolate/_fitpack.cp312-win_amd64.pyd",
+    "_internal/scipy/interpolate/_interpnd.cp312-win_amd64.pyd",
+    "_internal/scipy/interpolate/_ppoly.cp312-win_amd64.pyd",
+    "_internal/scipy/interpolate/_rbfinterp_pythran.cp312-win_amd64.pyd",
+    "_internal/scipy/interpolate/_rgi_cython.cp312-win_amd64.pyd",
+    "_internal/scipy/linalg/_batched_linalg.cp312-win_amd64.pyd",
+    "_internal/scipy/linalg/_cythonized_array_utils.cp312-win_amd64.pyd",
+    "_internal/scipy/linalg/_decomp_interpolative.cp312-win_amd64.pyd",
+    "_internal/scipy/linalg/_decomp_update.cp312-win_amd64.pyd",
+    "_internal/scipy/linalg/_fblas.cp312-win_amd64.pyd",
+    "_internal/scipy/linalg/_flapack.cp312-win_amd64.pyd",
+    "_internal/scipy/linalg/_internal_matfuncs.cp312-win_amd64.pyd",
+    "_internal/scipy/linalg/_linalg_pythran.cp312-win_amd64.pyd",
+    "_internal/scipy/linalg/_matfuncs_sqrtm_triu.cp312-win_amd64.pyd",
+    "_internal/scipy/linalg/_solve_toeplitz.cp312-win_amd64.pyd",
+    "_internal/scipy/linalg/cython_blas.cp312-win_amd64.pyd",
+    "_internal/scipy/linalg/cython_lapack.cp312-win_amd64.pyd",
+    "_internal/scipy/ndimage/_nd_image.cp312-win_amd64.pyd",
+    "_internal/scipy/ndimage/_ni_label.cp312-win_amd64.pyd",
+    "_internal/scipy/ndimage/_rank_filter_1d.cp312-win_amd64.pyd",
+    "_internal/scipy/optimize/_bglu_dense.cp312-win_amd64.pyd",
+    "_internal/scipy/optimize/_direct.cp312-win_amd64.pyd",
+    "_internal/scipy/optimize/_group_columns.cp312-win_amd64.pyd",
+    "_internal/scipy/optimize/_highspy/_core.cp312-win_amd64.pyd",
+    "_internal/scipy/optimize/_highspy/_highs_options.cp312-win_amd64.pyd",
+    "_internal/scipy/optimize/_lbfgsb.cp312-win_amd64.pyd",
+    "_internal/scipy/optimize/_lsap.cp312-win_amd64.pyd",
+    "_internal/scipy/optimize/_lsq/givens_elimination.cp312-win_amd64.pyd",
+    "_internal/scipy/optimize/_minpack.cp312-win_amd64.pyd",
+    "_internal/scipy/optimize/_moduleTNC.cp312-win_amd64.pyd",
+    "_internal/scipy/optimize/_pava_pybind.cp312-win_amd64.pyd",
+    "_internal/scipy/optimize/_slsqplib.cp312-win_amd64.pyd",
+    "_internal/scipy/optimize/_trlib/_trlib.cp312-win_amd64.pyd",
+    "_internal/scipy/optimize/_zeros.cp312-win_amd64.pyd",
+    "_internal/scipy/signal/_max_len_seq_inner.cp312-win_amd64.pyd",
+    "_internal/scipy/signal/_peak_finding_utils.cp312-win_amd64.pyd",
+    "_internal/scipy/signal/_sigtools.cp312-win_amd64.pyd",
+    "_internal/scipy/signal/_sosfilt.cp312-win_amd64.pyd",
+    "_internal/scipy/signal/_spline.cp312-win_amd64.pyd",
+    "_internal/scipy/signal/_upfirdn_apply.cp312-win_amd64.pyd",
+    "_internal/scipy/sparse/_csparsetools.cp312-win_amd64.pyd",
+    "_internal/scipy/sparse/_sparsetools.cp312-win_amd64.pyd",
+    "_internal/scipy/sparse/csgraph/_flow.cp312-win_amd64.pyd",
+    "_internal/scipy/sparse/csgraph/_matching.cp312-win_amd64.pyd",
+    "_internal/scipy/sparse/csgraph/_min_spanning_tree.cp312-win_amd64.pyd",
+    "_internal/scipy/sparse/csgraph/_reordering.cp312-win_amd64.pyd",
+    "_internal/scipy/sparse/csgraph/_shortest_path.cp312-win_amd64.pyd",
+    "_internal/scipy/sparse/csgraph/_tools.cp312-win_amd64.pyd",
+    "_internal/scipy/sparse/csgraph/_traversal.cp312-win_amd64.pyd",
+    "_internal/scipy/sparse/linalg/_dsolve/_superlu.cp312-win_amd64.pyd",
+    "_internal/scipy/sparse/linalg/_eigen/arpack/_arpacklib.cp312-win_amd64.pyd",
+    "_internal/scipy/sparse/linalg/_propack.cp312-win_amd64.pyd",
+    "_internal/scipy/spatial/_ckdtree.cp312-win_amd64.pyd",
+    "_internal/scipy/spatial/_distance_pybind.cp312-win_amd64.pyd",
+    "_internal/scipy/spatial/_distance_wrap.cp312-win_amd64.pyd",
+    "_internal/scipy/spatial/_hausdorff.cp312-win_amd64.pyd",
+    "_internal/scipy/spatial/_qhull.cp312-win_amd64.pyd",
+    "_internal/scipy/spatial/_voronoi.cp312-win_amd64.pyd",
+    "_internal/scipy/spatial/transform/_rigid_transform_cy.cp312-win_amd64.pyd",
+    "_internal/scipy/spatial/transform/_rotation_cy.cp312-win_amd64.pyd",
+    "_internal/scipy/special/_comb.cp312-win_amd64.pyd",
+    "_internal/scipy/special/_ellip_harm_2.cp312-win_amd64.pyd",
+    "_internal/scipy/special/_gufuncs.cp312-win_amd64.pyd",
+    "_internal/scipy/special/_specfun.cp312-win_amd64.pyd",
+    "_internal/scipy/special/_special_ufuncs.cp312-win_amd64.pyd",
+    "_internal/scipy/special/_ufuncs.cp312-win_amd64.pyd",
+    "_internal/scipy/special/_ufuncs_cxx.cp312-win_amd64.pyd",
+    "_internal/scipy/special/cython_special.cp312-win_amd64.pyd",
+    "_internal/scipy/stats/_ansari_swilk_statistics.cp312-win_amd64.pyd",
+    "_internal/scipy/stats/_biasedurn.cp312-win_amd64.pyd",
+    "_internal/scipy/stats/_levy_stable/levyst.cp312-win_amd64.pyd",
+    "_internal/scipy/stats/_qmc_cy.cp312-win_amd64.pyd",
+    "_internal/scipy/stats/_qmvnt_cy.cp312-win_amd64.pyd",
+    "_internal/scipy/stats/_rcont/rcont.cp312-win_amd64.pyd",
+    "_internal/scipy/stats/_sobol.cp312-win_amd64.pyd",
+    "_internal/scipy/stats/_stats.cp312-win_amd64.pyd",
+    "_internal/scipy/stats/_stats_pythran.cp312-win_amd64.pyd",
+    "_internal/scipy.libs/libscipy_openblas-197ee2fc9b4d071f7e048078cac74115.dll",
+    "_internal/select.pyd",
+    "_internal/shiboken6/MSVCP140.dll",
+    "_internal/shiboken6/Shiboken.pyd",
+    "_internal/shiboken6/shiboken6.abi3.dll",
+    "_internal/shiboken6/VCRUNTIME140.dll",
+    "_internal/shiboken6/VCRUNTIME140_1.dll",
+    "_internal/sqlite3.dll",
+    "_internal/ucrtbase.dll",
+    "_internal/unicodedata.pyd",
+    "_internal/VCRUNTIME140.dll",
+    "_internal/VCRUNTIME140_1.dll"
+  ],
+  "note": "Observed versions use the same PYTHONPATH as the frozen build. RECORD hashes are not wheel archive hashes. Source/native version statements use the actual binary inventory; dependency pins are a rebuild input, not byte-for-byte reproducibility.",
+  "native_components": [
+    {
+      "name": "CPython",
+      "version": "3.12.14",
+      "license": "PSF and included third-party terms",
+      "source": "https://www.python.org/downloads/release/python-31214/",
+      "purpose": "Embedded interpreter",
+      "notices": [
+        "third-party-licenses/CPython-3.12.14.txt"
+      ]
+    },
+    {
+      "name": "Qt",
+      "version": "6.10.3",
+      "license": "LGPL-3.0-only selected",
+      "source": "https://download.qt.io/archive/qt/6.10/6.10.3/",
+      "purpose": "Dynamically linked GUI libraries and image/platform plugins",
+      "notices": [
+        "third-party-licenses/LGPL-3.0-only.txt",
+        "third-party-licenses/GPL-3.0-only.txt"
+      ],
+      "corresponding_source": "Aurora-Third-Party-Sources-1.0.0-beta.1.zip"
+    },
+    {
+      "name": "OpenSSL",
+      "version": "3.6.5",
+      "license": "Apache-2.0",
+      "source": "https://github.com/openssl/openssl/tree/openssl-3.6.5",
+      "purpose": "CPython _ssl and _hashlib dynamic dependencies",
+      "notices": [
+        "third-party-licenses/OpenSSL-3.6.5-LICENSE.txt"
+      ]
+    },
+    {
+      "name": "ICU data",
+      "version": "78.3",
+      "license": "Unicode-3.0",
+      "source": "https://github.com/unicode-org/icu/tree/release-78-3",
+      "purpose": "Versioned icudt78 data DLL collected by the toolchain; not a nonversioned system ICU override",
+      "notices": [
+        "third-party-licenses/ICU-78.3-LICENSE.txt"
+      ]
+    },
+    {
+      "name": "Qt software rasterizer (Mesa llvmpipe / LLVM)",
+      "version": "as distributed with Qt 6.10.3",
+      "license": "MIT/Boost and applicable LLVM terms",
+      "source": "https://doc.qt.io/qt-6/qt-attribution-llvmpipe.html",
+      "purpose": "Optional software OpenGL backend",
+      "notices": [
+        "third-party-licenses/Qt-6.10-Mesa-llvmpipe-Attribution.html",
+        "third-party-licenses/Qt-6.10-LLVM-Attribution.html"
+      ]
+    },
+    {
+      "name": "Microsoft Visual C++ runtime",
+      "version": "14.44.35211.0",
+      "license": "Microsoft redistributable runtime terms",
+      "source": "Bundled runtime files supplied with the Python/Qt Windows distributions",
+      "purpose": "Native extensions and interpreter ABI runtime; no system-wide runtime installer"
+    }
+  ],
+  "tools": [
+    {
+      "name": "PyInstaller",
+      "version": "6.22.3",
+      "purpose": "Freezing with upstream bootloader exception"
+    },
+    {
+      "name": "pyinstaller-hooks-contrib",
+      "version": "2026.10",
+      "purpose": "Dependency collection"
+    },
+    {
+      "name": "Inno Setup",
+      "version": "6.7.4",
+      "purpose": "Per-user installer",
+      "notice": "third-party-licenses/Inno-Setup-6.7.4.txt"
+    }
+  ],
+  "inventory_sha256": "fb5900238f712ec19e748cf930883415e974cb94d44d823901efc7b8d9524059"
+}

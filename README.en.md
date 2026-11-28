@@ -15,7 +15,7 @@ Aurora is an XPS analysis tool from Sun’s Workshop. It brings samples, energy 
 | Launch, supported ordinary BE imports, projects, and fitting | Necessary runtime components are included |
 | Create .xlsx | Microsoft Excel is unnecessary for generation. Read it with a compatible viewer |
 | Use .opju files | Lawfully usable local Origin installation with working COM registration |
-| Use official BE from Thermo VGD | Specific vendor versions, signature and digest checks, and potentially Avantage, Excel COM and an interactive desktop |
+| Use official BE from Thermo VGD | Fresh automatic BE acquisition requires the full verified Avantage/vendor-component, Excel COM and interactive-desktop chain. Matching previously verified receipts can be reused under the existing source checks |
 
 [Quick start](docs/quickstart.en.md) · [Dependencies and formats](docs/dependencies.en.md) · [Limitations](docs/known-issues.en.md) · [Manuals](docs/manuals/README.md) · [Synthetic examples](examples/README.md) · [Release notes](release-notes/1.0.0-beta.1.en.md)
 

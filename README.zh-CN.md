@@ -15,7 +15,7 @@ Aurora 是 Sun’s Workshop 的 XPS 分析工具。在同一工程中管理样�
 | 启动、受支持的常规 BE 导入、工程和拟合 | 安装包自带所需运行组件 |
 | 生成 .xlsx | 生成本身不依赖 Microsoft Excel，查看请用兼容阅读器 |
 | 使用 .opju | 本机合法可用且 COM 注册正常的 Origin |
-| 使用 Thermo VGD 官方 BE | 限定厂商版本、签名与摘要验证，还可能需要 Avantage、Excel COM 和交互桌面 |
+| 使用 Thermo VGD 官方 BE | 新的自动 BE 获取需要完整经核查的 Avantage/厂商组件、Excel COM 及交互桌面；已有同源有效回执可按既有来源核查复用 |
 
 [快速上手](docs/quickstart.zh-CN.md) · [依赖与格式](docs/dependencies.zh-CN.md) · [限制](docs/known-issues.zh-CN.md) · [手册](docs/manuals/README.md) · [合成示例](examples/README.md) · [发行说明](release-notes/1.0.0-beta.1.zh-CN.md)
 

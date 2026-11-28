@@ -1,0 +1,39 @@
+Aurora XPS Analyzer 1.0.0 Beta 1
+第三方软件告知 / Third-party software notices
+
+安装目录的 licenses/third-party-licenses 提供适用许可及版权信息。
+sbom.json 列出精确版本、来源和原生载荷成员。
+The installed licenses/third-party-licenses directory contains the licenses
+and copyright notices. See sbom.json for versions, sources and native members.
+
+Qt, PySide6 Essentials and Shiboken are used under applicable LGPLv3 terms.
+The full LGPLv3 and GPLv3 texts are included. Refer to the companion Qt source
+archive for the unmodified version-matched QtBase, QtSvg, QtImageFormats and Qt
+for Python source with its build files. SOURCE-MANIFEST.json identifies the
+upstream packages and verified SHA-256. Review assets use the same private
+release.
+
+Qt、PySide6 Essentials 与 Shiboken 使用适用的 LGPLv3 条款。附完整
+LGPLv3 和 GPLv3。配套源码包提供版本对应的 QtBase、QtSvg、QtImageFormats
+和 Qt for Python 上游源码及构建文件。SOURCE-MANIFEST.json 提供核验摘要。
+
+Applicable LGPL rights are preserved, including modifying or replacing
+covered libraries and reverse engineering the combined program as necessary
+to debug such modifications. To replace libraries, use a copy of the entire
+installed folder and retain the DLL and plugin directory layout. Replace
+matching components with compatible files for the same architecture and ABI,
+then launch the copied program. The original is available for recovery.
+
+保留适用 LGPL 授予的库修改、替换及为调试改动而对组合程序进行必要逆向
+工程的权利。替换时复制完整安装目录，按原布局保留 DLL 与插件，采用相同
+架构及 ABI 的匹配兼容组件，再独立启动该副本。保留原目录以恢复。
+
+CPython, wheel components and Mesa llvmpipe use their respective terms.
+Inno Setup generates the installer. Origin, Excel and Thermo Avantage
+applications are separately supplied by their respective vendors.
+Aurora retains rights to its own work and supplies readable vendor bridge
+helpers as runtime resources for this private candidate.
+
+CPython、依赖库与 Mesa llvmpipe 分别适用各自条款。安装器使用 Inno Setup
+生成。Origin、Excel 和 Thermo Avantage 由其厂商另行提供。Aurora 原创部分
+保留权利。本私有候选保留运行所需的可读厂商桥接辅助脚本。

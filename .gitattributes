@@ -1,0 +1,7 @@
+# Preserve the reviewed bytes and download checksums of release artifacts.
+*.pdf -text
+*.docx -text
+*.zip -text
+*.json -text
+*.txt -text
+*.md text eol=lf

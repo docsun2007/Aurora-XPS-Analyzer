@@ -1,0 +1,103 @@
+{
+  "product": "Aurora XPS Analyzer",
+  "version": "1.0.0-beta.1",
+  "display_version": "1.0.0 Beta 1",
+  "build_id": "aurora-1.0.0-beta.1-bcfd124b3fde-20261127T150741450943Z",
+  "target_platform": "Windows x64",
+  "release_channel": "private-draft",
+  "publication_authorized": false,
+  "review_status": "PRIVATE_PARTIAL",
+  "signing_status": "Unsigned",
+  "validation": {
+    "application_payload": "1242 installed files equal the frozen payload",
+    "origin": "Installed executable worker generated an OPJU; a new owned Origin session independently reopened it",
+    "clean_machine_installation": "BLOCKED: no isolated clean Windows environment",
+    "shell_associations": "NOT TESTED in ordinary registered installation",
+    "older_upgrade": "NOT TESTED",
+    "installed_vgd_official_be": "NOT TESTED: designated local input unavailable",
+    "scientific_scope": "Unchanged; synthetic demonstration is not independent material validation",
+    "user_acceptance": "PENDING for this release candidate"
+  },
+  "validated_systems": [
+    {
+      "os": "Windows 11 Home 25H2 x64",
+      "build": "26200.9974",
+      "installation": "Task-owned isolated Inno variant with frozen application payload",
+      "clean_machine": false,
+      "origin": "OriginPro 2026 x64 10.30018",
+      "input_method": "Owned visible Windows UI Automation; screenshot capture is distinct from physical mouse input"
+    }
+  ],
+  "optional_dependencies": {
+    "xlsx_generation": "No Microsoft Excel requirement",
+    "opju": "Origin with compatible COM registration",
+    "official_vgd_be": "Validated vendor prerequisites include Avantage 6.10.0.59, vendor component and Excel COM"
+  },
+  "manuals": {
+    "zh-CN": {
+      "version": "1.0.0-beta.1 REL-01",
+      "formats": [
+        "PDF",
+        "DOCX"
+      ]
+    },
+    "en-US": {
+      "version": "1.0.0-beta.1 REL-01",
+      "formats": [
+        "PDF",
+        "DOCX"
+      ]
+    }
+  },
+  "known_issues": {
+    "zh-CN": "docs/known-issues.zh-CN.md",
+    "en-US": "docs/known-issues.en.md"
+  },
+  "artifacts": [
+    {
+      "name": "Aurora-1.0.0-beta.1-windows-x64-setup.exe",
+      "bytes": 119856172,
+      "sha256": "a955ce7aa52f446cb58dc7c592a8045c6a1c51912c0a37a3e4093e19657ac065"
+    },
+    {
+      "name": "Aurora-User-Manual-zh-CN-1.0.0-beta.1.pdf",
+      "bytes": 2876973,
+      "sha256": "3845228bbc785ba8453e52f30503d736575fa05578a11b16a9eabf6e7eba6857"
+    },
+    {
+      "name": "Aurora-User-Manual-zh-CN-1.0.0-beta.1.docx",
+      "bytes": 3670062,
+      "sha256": "e60bf2555db712eeb3f67a5234236e6335dca74ddafbd7c01211b7e94943b92f"
+    },
+    {
+      "name": "Aurora-User-Manual-en-US-1.0.0-beta.1.pdf",
+      "bytes": 3018728,
+      "sha256": "1710f21bdb637a95bc83ecb17b6cd1464cda53e591522d6df5a2fdb63cb94626"
+    },
+    {
+      "name": "Aurora-User-Manual-en-US-1.0.0-beta.1.docx",
+      "bytes": 3646068,
+      "sha256": "1cf31684a223234d509583d5a48fda725ccec99046461167119a8e6dcf0a242c"
+    },
+    {
+      "name": "Aurora-Demo-1.0.0-beta.1.zip",
+      "bytes": 89054,
+      "sha256": "298855c0fddb0bea713cb2c38fd2b1fbc52ee5cb19f0fff084613eee3150ee92"
+    },
+    {
+      "name": "Aurora-Third-Party-Sources-1.0.0-beta.1.zip",
+      "bytes": 78443488,
+      "sha256": "18241a4b6a5411c156363e113f9e9f2f16ee8af376d4498f5ab2a1134792e6da"
+    },
+    {
+      "name": "THIRD-PARTY-NOTICES.txt",
+      "bytes": 2392,
+      "sha256": "eba7ef0699cf7d46ecf930a46284e329a1ddabbb22fba99ed3024f65a529c34d"
+    },
+    {
+      "name": "sbom.json",
+      "bytes": 53024,
+      "sha256": "65bb378bc790860fd82da06bb0b922accf3120d6e6ee9388acb3ba2189d0cbc4"
+    }
+  ]
+}
