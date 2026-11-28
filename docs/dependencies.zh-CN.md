@@ -1,6 +1,6 @@
 # 依赖与输入格式
 
-[English](dependencies.en.md) · [返回说明](../README.zh-CN.md)
+[English](dependencies.en.md) · [返回说明](../README.md)
 
 | 数据或用途 | 本版边界 |
 | --- | --- |

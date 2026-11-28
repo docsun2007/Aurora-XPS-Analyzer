@@ -1,6 +1,6 @@
 # Aurora 快速上手
 
-[English](quickstart.en.md) · [返回说明](../README.zh-CN.md)
+[English](quickstart.en.md) · [返回说明](../README.md)
 
 把合成示例复制到可写目录。用 **文件 → 打开工程**，或点击 **导入数据**分别准备样品 A、B。核对结合能/单位、强度通道以及 C1s、O1s 的归属。
 
