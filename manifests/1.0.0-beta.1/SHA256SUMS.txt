@@ -1,10 +1,10 @@
-a955ce7aa52f446cb58dc7c592a8045c6a1c51912c0a37a3e4093e19657ac065  Aurora-1.0.0-beta.1-windows-x64-setup.exe
+72b8354bd0e02e48bc87149ad3f031218d9beaf712889bee52c398ffeb1b04d4  Aurora-1.0.0-beta.1-windows-x64-setup.exe
 298855c0fddb0bea713cb2c38fd2b1fbc52ee5cb19f0fff084613eee3150ee92  Aurora-Demo-1.0.0-beta.1.zip
 18241a4b6a5411c156363e113f9e9f2f16ee8af376d4498f5ab2a1134792e6da  Aurora-Third-Party-Sources-1.0.0-beta.1.zip
 1cf31684a223234d509583d5a48fda725ccec99046461167119a8e6dcf0a242c  Aurora-User-Manual-en-US-1.0.0-beta.1.docx
 1710f21bdb637a95bc83ecb17b6cd1464cda53e591522d6df5a2fdb63cb94626  Aurora-User-Manual-en-US-1.0.0-beta.1.pdf
 e60bf2555db712eeb3f67a5234236e6335dca74ddafbd7c01211b7e94943b92f  Aurora-User-Manual-zh-CN-1.0.0-beta.1.docx
 3845228bbc785ba8453e52f30503d736575fa05578a11b16a9eabf6e7eba6857  Aurora-User-Manual-zh-CN-1.0.0-beta.1.pdf
-eb996f477af407673fd9c3c559c1f1115472bfe57d49a9f592412aa1b5863125  release-manifest.json
+f0b0971ba5d2d613bd9042432b39fbfec974343bdce852815b2f8cbc095697a1  release-manifest.json
 65bb378bc790860fd82da06bb0b922accf3120d6e6ee9388acb3ba2189d0cbc4  sbom.json
 eba7ef0699cf7d46ecf930a46284e329a1ddabbb22fba99ed3024f65a529c34d  THIRD-PARTY-NOTICES.txt

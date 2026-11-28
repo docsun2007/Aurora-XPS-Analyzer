@@ -56,8 +56,8 @@
   "artifacts": [
     {
       "name": "Aurora-1.0.0-beta.1-windows-x64-setup.exe",
-      "bytes": 119856172,
-      "sha256": "a955ce7aa52f446cb58dc7c592a8045c6a1c51912c0a37a3e4093e19657ac065"
+      "bytes": 119856561,
+      "sha256": "72b8354bd0e02e48bc87149ad3f031218d9beaf712889bee52c398ffeb1b04d4"
     },
     {
       "name": "Aurora-User-Manual-zh-CN-1.0.0-beta.1.pdf",
@@ -99,5 +99,18 @@
       "bytes": 53024,
       "sha256": "65bb378bc790860fd82da06bb0b922accf3120d6e6ee9388acb3ba2189d0cbc4"
     }
-  ]
+  ],
+  "installer_revision": {
+    "date": "2026-11-28",
+    "scope": "Project file icon registration only; application payload and icon designs unchanged",
+    "source_commit": "3df6250725505a4f439a25ad86d23e21fa923dbe",
+    "installer_script_sha256": "d73452922493ade66276ad2289753cadbaf27f4d75093d5de074ab15e77afeb8",
+    "supersedes_installer_sha256": "a955ce7aa52f446cb58dc7c592a8045c6a1c51912c0a37a3e4093e19657ac065",
+    "installer_sha256": "72b8354bd0e02e48bc87149ad3f031218d9beaf712889bee52c398ffeb1b04d4",
+    "user_acceptance": "USER_ACCEPTED",
+    "feedback_source": "Explicit user confirmation in this chat on 2026-11-28",
+    "acceptance_scope": "Project file icon fix only; not release-wide acceptance or scientific approval",
+    "application_payload": "Unchanged frozen payload: 1242 files",
+    "scientific_scope": "Unchanged; existing limitations and historical test records retained"
+  }
 }
