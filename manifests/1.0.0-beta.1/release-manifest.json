@@ -1,12 +1,12 @@
 {
-  "product": "Aurora XPS Analyzer",
+  "product": "Aurora-XPS Analyzer",
   "version": "1.0.0-beta.1",
   "display_version": "1.0.0 Beta 1",
   "build_id": "aurora-1.0.0-beta.1-bcfd124b3fde-20261127T150741450943Z",
   "target_platform": "Windows x64",
-  "release_channel": "private-draft",
-  "publication_authorized": false,
-  "review_status": "PRIVATE_PARTIAL",
+  "release_channel": "public-beta",
+  "publication_authorized": true,
+  "review_status": "BETA_VALIDATION_PARTIAL",
   "signing_status": "Unsigned",
   "validation": {
     "application_payload": "1242 installed files equal the frozen payload",
@@ -16,7 +16,7 @@
     "older_upgrade": "NOT TESTED",
     "installed_vgd_official_be": "NOT TESTED: designated local input unavailable",
     "scientific_scope": "Unchanged; synthetic demonstration is not independent material validation",
-    "user_acceptance": "PENDING for this release candidate"
+    "user_acceptance": "Project file icon fix accepted; see installer_revision"
   },
   "validated_systems": [
     {
@@ -47,7 +47,8 @@
         "PDF",
         "DOCX"
       ]
-    }
+    },
+    "distribution_note": "REL-01 manual and in-package references to private access predate public distribution. Use the public release URLs."
   },
   "known_issues": {
     "zh-CN": "docs/known-issues.zh-CN.md",
@@ -91,8 +92,8 @@
     },
     {
       "name": "THIRD-PARTY-NOTICES.txt",
-      "bytes": 2392,
-      "sha256": "eba7ef0699cf7d46ecf930a46284e329a1ddabbb22fba99ed3024f65a529c34d"
+      "bytes": 2514,
+      "sha256": "8d3d2a2a0f632af5c26081b65ce0b25979b45b7e76b39014c97ba75b4ded80a6"
     },
     {
       "name": "sbom.json",
@@ -108,9 +109,11 @@
     "supersedes_installer_sha256": "a955ce7aa52f446cb58dc7c592a8045c6a1c51912c0a37a3e4093e19657ac065",
     "installer_sha256": "72b8354bd0e02e48bc87149ad3f031218d9beaf712889bee52c398ffeb1b04d4",
     "user_acceptance": "USER_ACCEPTED",
-    "feedback_source": "Explicit user confirmation in this chat on 2026-11-28",
     "acceptance_scope": "Project file icon fix only; not release-wide acceptance or scientific approval",
     "application_payload": "Unchanged frozen payload: 1242 files",
     "scientific_scope": "Unchanged; existing limitations and historical test records retained"
-  }
+  },
+  "release_tag": "v1.0.0-beta.1",
+  "release_url": "https://github.com/docsun2007/Aurora-XPS-Analyzer/releases/tag/v1.0.0-beta.1",
+  "application_source_commit": "bcfd124b3fdebc7e2ef7ccc49f1fee2ed44f5b68"
 }

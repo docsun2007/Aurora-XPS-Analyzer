@@ -1,5 +1,5 @@
 ---
-name: 私有审阅反馈 Private review feedback
+name: Beta 反馈 Public Beta feedback
 about: 报告可复现的问题，使用脱敏信息 Report a reproducible issue with redacted details
 title: ''
 labels: ''

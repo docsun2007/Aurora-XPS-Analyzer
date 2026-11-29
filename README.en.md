@@ -11,7 +11,7 @@
 
 [Features](#features) · [Screenshots](#screenshots) · [Version and installation](#version-and-installation) · [Manuals and examples](#manuals-and-examples) · [Feedback](#feedback)
 
-> **Private review candidate.** The release remains a draft prerelease, with installation checks still outstanding; see [known limitations](docs/known-issues.en.md). Access to this repository and its release assets requires the appropriate GitHub account permissions.
+> **Public Beta.** Available for public download and trial use. See the [known limitations](docs/known-issues.en.md) for installation, upgrades, optional integrations and scientific scope.
 
 ## Workbench and sample management
 
@@ -75,13 +75,13 @@ You can preview results without creating a figure page first. Start with the syn
 
 ## Version and installation
 
-**Aurora 1.0.0 Beta 1 · Windows x64 · Private draft / prerelease**
+**Aurora 1.0.0 Beta 1 · Windows x64 · Public Beta (prerelease)**
 
-- [Open this version's draft release](https://github.com/docsun2007/Aurora-XPS-Analyzer/releases/tag/untagged-7bfd810a3a450485b714)
-- [Windows x64 installer: Aurora-1.0.0-beta.1-windows-x64-setup.exe](https://github.com/docsun2007/Aurora-XPS-Analyzer/releases/download/untagged-7bfd810a3a450485b714/Aurora-1.0.0-beta.1-windows-x64-setup.exe)
+- [Open this version’s release](https://github.com/docsun2007/Aurora-XPS-Analyzer/releases/tag/v1.0.0-beta.1)
+- [**Download the Windows x64 installer (.exe)**](https://github.com/docsun2007/Aurora-XPS-Analyzer/releases/download/v1.0.0-beta.1/Aurora-1.0.0-beta.1-windows-x64-setup.exe)
 - [SHA-256 checksums](manifests/1.0.0-beta.1/SHA256SUMS.txt) · [Release notes](release-notes/1.0.0-beta.1.en.md)
 
-Draft and asset visibility depends on account permissions; read-only repository access does not necessarily include draft access. Use an authorized account. The desktop application itself does not require a GitHub login. The installer is unsigned: verify its private source and checksum, and follow your organization's installation policy. GitHub's repository source archive contains product documentation; install using the `setup.exe` above.
+The installer is unsigned. Download it from the official release above, verify its SHA-256 and follow your organization's installation policy. GitHub’s automatic ZIP and TAR.GZ archives contain this product documentation repository. Use the installer above to install the application.
 
 Representative operations were tested on Windows 11 x64 in an isolated installation environment. Clean-machine installation, ordinary file associations and upgrades from older versions remain among the gaps. See [dependencies](docs/dependencies.en.md), [known limitations](docs/known-issues.en.md) and the [version manifest](manifests/1.0.0-beta.1/release-manifest.json) for conditions and actual verification scope.
 
@@ -90,7 +90,7 @@ Representative operations were tested on Windows 11 x64 in an isolated installat
 - **Complete PDF manuals:** [简体中文](docs/manuals/1.0.0-beta.1/Aurora-User-Manual-zh-CN-1.0.0-beta.1.pdf) · [English](docs/manuals/1.0.0-beta.1/Aurora-User-Manual-en-US-1.0.0-beta.1.pdf)
 - **Quick start:** [简体中文](docs/quickstart.zh-CN.md) · [English](docs/quickstart.en.md)
 - **Practice files:** [Synthetic inputs and reopenable example projects](examples/README.md)
-- **More resources:** [PDF / DOCX manual index](docs/manuals/README.md) · [Private review and licensing](licenses/PRIVATE-REVIEW.md) · [Third-party notices](licenses/THIRD-PARTY-NOTICES.txt)
+- **More resources:** [PDF / DOCX manual index](docs/manuals/README.md) · [Public Beta trial and licensing](licenses/PUBLIC-BETA.md) · [Third-party notices](licenses/THIRD-PARTY-NOTICES.txt)
 
 Copy examples to a writable folder before practicing, and keep the originals. Numerical confirmation in a teaching exercise is not scientific approval of a measured sample.
 
@@ -98,7 +98,7 @@ Copy examples to a writable folder before practicing, and keep the originals. Nu
 
 Aurora is Sun’s Workshop's XPS analysis and plotting application. The established brand brings together aurora light, conifer forests and lake reflections. The workbench keeps data, parameters, interpretations and output in a project that can be revisited and edited.
 
-This repository is the product and user-documentation entry point. Development code remains in a separate [private source repository](https://github.com/docsun2007/Aurora-XPS-Analyzer-Source), available according to authorization. Current scientific scope, literature-use boundaries and historical limitations are unchanged by this page or the repository rename.
+This repository provides product information, downloads and user documentation. Aurora’s original software is closed source, with the complete development source kept in a separate private repository. Third-party components retain their respective licenses. Notices and applicable corresponding source are available with this release.
 
 ## Feedback
 

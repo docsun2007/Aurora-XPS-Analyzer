@@ -10,8 +10,8 @@ Qt, PySide6 Essentials and Shiboken are used under applicable LGPLv3 terms.
 The full LGPLv3 and GPLv3 texts are included. Refer to the companion Qt source
 archive for the unmodified version-matched QtBase, QtSvg, QtImageFormats and Qt
 for Python source with its build files. SOURCE-MANIFEST.json identifies the
-upstream packages and verified SHA-256. Review assets use the same private
-release.
+upstream packages and verified SHA-256. The corresponding source is available with this Public Beta:
+https://github.com/docsun2007/Aurora-XPS-Analyzer/releases/download/v1.0.0-beta.1/Aurora-Third-Party-Sources-1.0.0-beta.1.zip
 
 Qt、PySide6 Essentials 与 Shiboken 使用适用的 LGPLv3 条款。附完整
 LGPLv3 和 GPLv3。配套源码包提供版本对应的 QtBase、QtSvg、QtImageFormats
@@ -32,8 +32,8 @@ CPython, wheel components and Mesa llvmpipe use their respective terms.
 Inno Setup generates the installer. Origin, Excel and Thermo Avantage
 applications are separately supplied by their respective vendors.
 Aurora retains rights to its own work and supplies readable vendor bridge
-helpers as runtime resources for this private candidate.
+helpers as runtime resources for this build.
 
 CPython、依赖库与 Mesa llvmpipe 分别适用各自条款。安装器使用 Inno Setup
 生成。Origin、Excel 和 Thermo Avantage 由其厂商另行提供。Aurora 原创部分
-保留权利。本私有候选保留运行所需的可读厂商桥接辅助脚本。
+保留权利。本版附带运行所需的可读厂商桥接辅助脚本。

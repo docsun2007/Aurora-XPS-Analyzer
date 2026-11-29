@@ -11,7 +11,7 @@
 
 [功能概览](#核心功能) · [界面展示](#界面展示) · [版本与安装](#版本与安装) · [手册与示例](#手册与示例) · [反馈](#反馈)
 
-> **当前为私有审阅候选版。** 发行保持草稿和预发行状态，安装验证仍有未覆盖事项；详见[已知限制](docs/known-issues.zh-CN.md)。本页及发行附件需使用具有相应权限的 GitHub 账户访问。
+> **Public Beta。** 可公开下载试用。Windows 安装、升级、可选依赖和科学模型的覆盖范围见[已知限制](docs/known-issues.zh-CN.md)。
 
 ## 工作台与样品管理
 
@@ -75,13 +75,13 @@
 
 ## 版本与安装
 
-**Aurora 1.0.0 Beta 1 · Windows x64 · 私有草稿 / 预发行**
+**Aurora 1.0.0 Beta 1 · Windows x64 · Public Beta（预发行）**
 
-- [查看本版发行草稿](https://github.com/docsun2007/Aurora-XPS-Analyzer/releases/tag/untagged-7bfd810a3a450485b714)
-- [Windows x64 安装包：Aurora-1.0.0-beta.1-windows-x64-setup.exe](https://github.com/docsun2007/Aurora-XPS-Analyzer/releases/download/untagged-7bfd810a3a450485b714/Aurora-1.0.0-beta.1-windows-x64-setup.exe)
+- [查看本版 Release](https://github.com/docsun2007/Aurora-XPS-Analyzer/releases/tag/v1.0.0-beta.1)
+- [**下载 Windows x64 安装包（.exe）**](https://github.com/docsun2007/Aurora-XPS-Analyzer/releases/download/v1.0.0-beta.1/Aurora-1.0.0-beta.1-windows-x64-setup.exe)
 - [SHA-256 校验清单](manifests/1.0.0-beta.1/SHA256SUMS.txt) · [发行说明](release-notes/1.0.0-beta.1.zh-CN.md)
 
-草稿及附件的可见性取决于账户权限，具有仓库只读权限不一定能查看发行草稿。请以获授权账户访问；桌面程序本身无需登录 GitHub。安装器尚未签名，请核对私有来源和校验值，遵守所在单位的安装策略。GitHub 的仓库源码压缩包是产品资料，安装请使用上述 `setup.exe`。
+安装器未签名。请从上述正式 Release 下载，核对 SHA-256，并遵守所在单位的安装策略。Release 自带的 ZIP 和 TAR.GZ 是本产品资料仓库的归档。请使用上述安装包安装。
 
 本候选已在 Windows 11 x64 的隔离安装环境验证代表性操作；干净机器、普通文件关联与旧版升级等仍有缺口。支持条件和实际验证范围分别见[依赖说明](docs/dependencies.zh-CN.md)、[已知限制](docs/known-issues.zh-CN.md)与[版本清单](manifests/1.0.0-beta.1/release-manifest.json)。
 
@@ -90,7 +90,7 @@
 - **完整 PDF 手册：** [简体中文](docs/manuals/1.0.0-beta.1/Aurora-User-Manual-zh-CN-1.0.0-beta.1.pdf) · [English](docs/manuals/1.0.0-beta.1/Aurora-User-Manual-en-US-1.0.0-beta.1.pdf)
 - **快速上手：** [简体中文](docs/quickstart.zh-CN.md) · [English](docs/quickstart.en.md)
 - **练习资料：** [合成输入与可重开的示例工程](examples/README.md)
-- **更多资料：** [PDF / DOCX 手册目录](docs/manuals/README.md) · [私有审阅与许可](licenses/PRIVATE-REVIEW.md) · [第三方告知](licenses/THIRD-PARTY-NOTICES.txt)
+- **更多资料：** [PDF / DOCX 手册目录](docs/manuals/README.md) · [公开 Beta 试用与许可](licenses/PUBLIC-BETA.md) · [第三方告知](licenses/THIRD-PARTY-NOTICES.txt)
 
 将示例复制到自己的可写目录再练习，保留原工程。教学中的数值确认不是对真实样品的科学批准。
 
@@ -98,7 +98,7 @@
 
 Aurora 是 Sun’s Workshop 的 XPS 分析与绘图工具。极光、针叶林与湖面倒影构成已确定的品牌意象；工作台把数据、参数、解释和输出放在一个可以回看、继续编辑的工程中。
 
-这里是产品介绍与使用资料入口。开发源码保存在独立的[私有源码仓库](https://github.com/docsun2007/Aurora-XPS-Analyzer-Source)，按授权访问。当前科学适用范围、文献使用边界和历史限制不因页面或仓库名称更新而改变。
+这里提供产品介绍、安装包和使用资料。Aurora 原创软件为闭源，完整开发源码保存在独立的私有仓库。随包第三方组件按各自许可证提供，适用的告知和对应源码在同版 Release 中下载。
 
 ## 反馈
 
